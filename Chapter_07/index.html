@@ -20,7 +20,7 @@
     <h1>My Goals for the Year</h1>
     <!-- </section> -->
 
-    <nav>
+    <nav aria-label="Main Navigation">
       <ul>
         <li>
           <a href="#html">Learning HTML</a>
@@ -36,8 +36,8 @@
 
   <main>
     <article id="html">
+      <h2>I am ready to learn HTML!</h2>
       <section>
-        <h2>I am ready to learn HTML!</h2>
         <p>This is my first webpage.</p>
         <img src="img/html5-logo.png" alt="HTML5 Logo" title="I am learning HTML5" width="250">
 
@@ -64,7 +64,7 @@
               <a href="https://developer.mozilla.org" target="_blank">MDN</a></abbr>.</li>
         </ol>
 
-        <aside>
+        <aside aria-label="Daily Coding Challenge">
           <details>
             <summary>
               Guess the <mark> number of hours</mark> I code per day
@@ -76,6 +76,7 @@
             </p>
           </details>
         </aside>
+      </section>
 
     </article>
 
@@ -86,14 +87,14 @@
       <h2>I am also planning a vacation</h2>
       <p>I am really working hard and <em>really need a getaway</em>.</p>
       <p>I live in Mumbai so I want to visit snowy locations.</p>
-      <ul>
-        <section>
-          <h3>Places I'd Like to Visit</h3>
+      <section>
+        <h3>Places I'd Like to Visit</h3>
+        <ul>
           <li>
 
             <p>I have heard good things about Nainital.</p>
             <figure>
-              <img src="img/nainital.jpg" alt="Nainital" width="600" title="I want to visit a Nainital Village"
+              <img src="img/nainital.jpg" alt="Nainital" width="600" title="I want to visit a Nainital village"
                 loading="eager">
 
               <figcaption>
@@ -104,28 +105,27 @@
           </li>
 
           <li>
-            <p>I've heard good things about going here:
+            <p>I've heard good things about going here:</p>
             <ol>
-              <address>
-                <li>Southern Patagonian Ice Field, Chile <br></li>
-                <li>Niseko, Hokkaido, Japan <br></li>
-                <li>Gulmarg, <abbr title="Jammu & Kashmir">J&K</abbr>, India<br></li>
-                <li>Manali and Solang Valley, Himachal Pradesh, India</li>
-
-                <figure>
-                  <img src="img/vacation.jpg" alt="Snowy Vacation" title="It's 5'o clock somewhere" width="500"
-                    loading="eager">
-                  <figcaption>
-                    A Snow Vacation Image
-                  </figcaption>
-
-                </figure>
+              <li>Southern Patagonian Ice Field, Chile</li>
+              <li>Niseko, Hokkaido, Japan</li>
+              <li>Gulmarg, <abbr title="Jammu & Kashmir">J&K</abbr>, India</li>
+              <li>Manali and Solang Valley, Himachal Pradesh, India</li>
             </ol>
+
+            <address>
+              <figure>
+                <img src="img/vacation.jpg" alt="Snowy Vacation" title="It's 5 o'clock somewhere" width="500"
+                  loading="eager">
+                <figcaption>
+                  A Snow Vacation Image
+                </figcaption>
+
+              </figure>
             </address>
-            </p>
           </li>
-        </section>
-      </ul>
+        </ul>
+      </section>
 
       <section>
         <h3>Places I Want to Avoid</h3>
@@ -139,7 +139,6 @@
           <dt>Mountain Tops</dt>
           <dd>These are also cold.</dd>
         </dl>
-      </section>
       </section>
     </article>
   </main>
