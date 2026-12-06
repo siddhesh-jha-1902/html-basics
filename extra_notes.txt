@@ -1,0 +1,12 @@
+<br> breaks line
+<hr> adds horizontal rule
+&nbsp; adds a space (no breaking space)
+&lt; makes < symbol
+&gt; makes > symbol
+&copy; makes copyright symbol
+
+< self_closing_tag_name > is how it is generally used.
+< self_closing_tag_name /> is also a way to indicate self closing tags, but is not required for HTML5, generally REACT requires it.
+for images, we can set them at lazy loading mode to remove the extra load at the server. Given that the images are below the fold, the ones above are set as eager loading.
+Eager loading mode loads the image with the page itself. (use case: images above fold or very less images in the webpage)
+Lazy loading mode loads the image when the browser is near it. (use case: lots of images below fold)
