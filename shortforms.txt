@@ -3,3 +3,4 @@
 &nbsp; adds a space (no breaking space)
 &lt; makes < symbol
 &gt; makes > symbol
+&copy; makes copyright symbol
