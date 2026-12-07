@@ -10,3 +10,4 @@
 for images, we can set them at lazy loading mode to remove the extra load at the server. Given that the images are below the fold, the ones above are set as eager loading.
 Eager loading mode loads the image with the page itself. (use case: images above fold or very less images in the webpage)
 Lazy loading mode loads the image when the browser is near it. (use case: lots of images below fold)
+Captions in tables are automatically highlighted above the table via colspan
