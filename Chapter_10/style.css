@@ -17,3 +17,13 @@ th, td, caption{
   border-collapse: separate;
   padding: 0.5rem;
 }
+
+fieldset {
+  border: 2px solid #888;
+  padding: 10px;
+  margin: 10px;
+}
+
+legend {
+  padding: 0 5px;
+}
